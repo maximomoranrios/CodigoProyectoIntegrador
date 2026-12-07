@@ -1,5 +1,4 @@
-CIBER BETO - Sistema de inventario (arquitectura MVC + diseño de Figma)
-=======================================================================
+CIBER BETO - Sistema de inventario
 
 REQUISITOS
 - Python 3.10 o superior (con tkinter)
